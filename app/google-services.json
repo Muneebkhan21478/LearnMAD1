@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363069818498",
+    "project_id": "learnmad1",
+    "storage_bucket": "learnmad1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363069818498:android:72b0e869fce8a647d6169b",
+        "android_client_info": {
+          "package_name": "com.example.learnmad1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChZ6Plvyruwfp11bNSnLQLiDq8MUun1_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
